@@ -1,0 +1,16 @@
+langchain_openai>=0.3.31
+langchain_core>=0.3.74
+python-dotenv>=1.1.1
+streamlit>=1.48.1
+langchain_community>=0.3.27
+langserve>=0.3.1
+fastapi>=0.116.1
+uvicorn>=0.35.0
+sse_starlette>=3.0.2
+pydantic>=2.10.0,<2.11.0
+bs4
+pypdf
+chromadb
+arxiv
+wikipedia
+faiss-cpu
